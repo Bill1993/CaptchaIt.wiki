@@ -1,4 +1,4 @@
-> Quick Guide
+# Quick Guide
 
 Come up with an idea for a feature or find a bug.
 If your proposed change is a new feature, ensure your change fits Captchalt's goals.
@@ -71,9 +71,10 @@ For a prolonged description, please add continue on the full description.
 The first description line should be one sentence and should not exceed 10 words.
 Example commit message
 
-Fixed bugs with /saconfig clear.
-Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. They can also simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, meaning you can not remove your current IP or an IP that does not belong to you.
-Submitting Your Changes
+> Fixed bugs with /saconfig clear.
+> Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. They can also     > simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, meaning you can not remove your  
+> current IP or an IP that does not belong to you.
+> Submitting Your Changes
 
 Push your changes to the topic branch in your fork of the repository.
 Submit a pull request to this repository.
