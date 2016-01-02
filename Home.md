@@ -1,1 +1,1 @@
-Welcome to the CaptchaIt wiki!
+\nWelcome to the CaptchaIt wiki!
