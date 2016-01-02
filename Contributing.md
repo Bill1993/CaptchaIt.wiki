@@ -23,17 +23,13 @@ If your issue is a feature request, ensure it fits Captchalt's goals and describ
 Fork the repository on GitHub.
 Does the change fit Captchalt's goals?
 
-As a rough guideline, ask yourself the following questions to determine if your proposed change fits the TotalFreedomMod project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
-
-Is the change in line with the principles of "Total Freedom"? TotalFreedom is a freedom-based server. We do not normally make changes that restrict players unless absolutely necessary.
-
-Is the change directed towards the TotalFreedom server? Changes must be directed towards the TotalFreedom server. Changes such as adding ranks, adding the name of other TotalFreedom-like servers will not likely be accepted.
+As a rough guideline, ask yourself the following questions to determine if your proposed change fits the Captchalt project's goals. Please remember that this is only a rough guideline and may or may not reflect the definitive answer to this question.
 
 Does the change add a feature that involves micromanagement? Pull requests that involve adding a micromanagement feature will likely not be accepted. This includes shorthands for multiple commands.
 
 Is a similar feature already present? Features that have very similar alternatives will not be added. For example, a command that temporarily bans a player from the server is very similar to the /tban command and thus will likely not be accepted.
 
-Pull Request Requirements
+# Pull Request Requirements
 
 Due to a lot of pull requests, and the effort it takes to review each PR, some requirements for pull requests have been imposed. PRs opened that do not meet the pull request requirements may be closed.
 
@@ -41,14 +37,16 @@ PRs must only address issues which are marked as "accepted".
 PRs must only address one issue per PR, not several.
 PRs must not solely be grammar fixes, config-edits, single-line changes or message rephrasing edits. Small edits such as these take very little effort to make and a lot more effort to review and integrate into the codebase.
 PRs must be compiled and tested before they are submitted. If your PR does not function or has clearly not been tested, it may be closed without notice.
-Making Changes
+
+# Making Changes
 
 Create a topic branch from where you want to base your work.
 This is usually the latest version branch. (i.e. TFM50) See Branching Policy for more information.
 Name your branch something relevant to the change you are going to make.
 To quickly create a topic branch based on a base branch, use git checkout <basebranch> followed by git checkout -b <newbranch>. Avoid working directly on the master branch.
 Make sure your change meets our code requirements.
-Code requirements
+
+# Code requirements
 
 Code must be written in Allman style, and that it follows Java Code Conventions.
 No tabs; use 4 spaces for indentation.
@@ -72,9 +70,9 @@ The first description line should be one sentence and should not exceed 10 words
 Example commit message
 
 > Fixed bugs with /saconfig clear.
-> Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. They can also     > simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, meaning you can not remove your  
-> current IP or an IP that does not belong to you.
-> Submitting Your Changes
+> Admins can now use /saconfig clear [ip] to remove the designated IP (only their own IPs can be removed. They can also     > simply use /saconfig clear to remove all IPs but the current one. /saconfig clear is safe, meaning you can not remove your current IP or an IP that does not belong to you.
+
+# Submitting Your Changes
 
 Push your changes to the topic branch in your fork of the repository.
 Submit a pull request to this repository.
